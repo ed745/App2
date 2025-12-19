@@ -1,0 +1,5 @@
+{
+  "name": "FinanzaVuelo - Control de Gastos y Ahorro",
+  "description": "Una bitácora de vuelo financiera para gestionar ingresos, gastos y ahorros programados con análisis inteligente y soporte multi-divisa (USD/COP).",
+  "requestFramePermissions": []
+}
